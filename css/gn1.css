@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    font-size: 22px;
+    line-height: 2;
+    background-color: black;
+    color:black;
+}
+
+.contenedor {
+    max-width: 960px;
+    margin: 100px auto;
+    outline: 6px solid yellow;
+    background-color: wheat;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    column-gap: 20px;
+    row-gap: 40px;
+}
+
+.parte {
+    background-color: red;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    padding: 20px;
+    border: bisque 1px solid;
+
+    text-align: center;
+    border-radius: 8px;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.parte:hover {
+    color: wheat;
+}
+
+.parte-1 {
+    background-color: orange;
+    grid-area: 1/1 / span 2 / span 2;
+}
+
+.parte-2 {
+    background-color: firebrick;
+}
+
+.parte-3 {
+    background-color: blue;
+}
+
+.parte-4 {
+    background-color: yellowgreen;
+}
+
+.parte-5 {
+    background-color: rebeccapurple;
+    grid-column: 2/4;
+}
+
+.parte-6 {
+    background-color: fuchsia;
+}
+
+.parte-7 {
+    background-color: aqua;
+}
+
+.parte-8 {
+    background-color: dimgray;
+}
+
+.parte-9 {
+    background-color: chartreuse;
+    grid-column: 1/4;
+}
+
